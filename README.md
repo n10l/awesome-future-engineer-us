@@ -8,12 +8,14 @@
 
 > What engineering students in the United States need beyond the degree: free courses, FE and PE exams, internships, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 21 October 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 22 October 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
 - [Study for Free](#study-for-free)
 - [Exams & Licensing](#exams--licensing)
+- [Internships & Co-ops](#internships--co-ops)
+- [Research Programs](#research-programs)
 
 ## Study for Free
 
@@ -33,6 +35,29 @@
 - [NCEES Member Licensing Board Directory](https://ncees.org/licensing-boards/) - Contacts and websites for engineering and surveying boards in all 50 states, DC and US territories.
 - [NSPE: How to Get Licensed](https://www.nspe.org/about/about-professional-engineering/how-get-licensed) - Four-step guide covering Engineer Intern (EI/EIT) status, experience, state rules and the PE exam.
 - [ABET-Accredited Program Search](https://amspub.abet.org/aps) - Look up past and current ABET accreditation for college engineering, computing and technology programs.
+
+## Internships & Co-ops
+
+- [NASA Internship Programs](https://www.nasa.gov/learning-resources/internship-programs/) - Paid OSTEM internships for US citizens 18 and older with a 3.0 GPA, plus Pathways roles toward civil service.
+- [Federal Pathways Internships (USAJOBS)](https://www.usajobs.gov/HiringPath/Students) - Paid federal internships for enrolled students that can lead to a term or permanent government job.
+- [JPL Internships](https://www.jpl.nasa.gov/edu/internships/) - Summer, year-round and visiting student research programs at NASA's Jet Propulsion Laboratory.
+- [AFRL Scholars Program](https://afrlscholars.usra.edu/) - Stipend-paid internships at Air Force Research Laboratory sites for US citizen students aged 16 and up.
+- [ORISE Internships and Fellowships](https://orise.orau.gov/internships-fellowships/) - ORAU-run listings of research opportunities at DOE labs and other federal agencies, searchable on Zintellect.
+- [Sandia National Laboratories Internships](https://www.sandia.gov/careers/career-possibilities/students-and-postdocs/internships-co-ops/) - Paid summer, year-round and co-op internships; technical roles need a 3.0 GPA and some need citizenship.
+- [Lawrence Livermore National Laboratory Student Internships](https://www.llnl.gov/join-our-team/careers/students) - Undergraduate and graduate internships; summer roles are usually posted between September and February.
+- [National Laboratory of the Rockies Internships](https://www.nlr.gov/careers/internships) - Open to full-time undergraduate and graduate students at DOE's lab for critical minerals and energy.
+- [Google Students](https://www.google.com/about/careers/applications/students/) - Hub for internships, early-career roles, apprenticeships and application guidance for students.
+
+## Research Programs
+
+- [NSF Research Experiences for Undergraduates (REU)](https://www.nsf.gov/funding/initiatives/reu) - Funded research sites where undergraduates do intensive projects, with stipends and often housing and travel.
+- [DOE Science Undergraduate Laboratory Internships (SULI)](https://science.osti.gov/wdts/suli) - Paid 10-week summer or semester research internships at 17 national labs for undergraduates and recent grads.
+- [DOE Community College Internships (CCI)](https://science.osti.gov/wdts/cci) - Paid 10-week technical internships at national laboratories for students at two-year colleges.
+- [NIST Summer Undergraduate Research Fellowship (SURF)](https://www.nist.gov/surf) - Paid 11-week summer research in Gaithersburg, MD or Boulder, CO for US citizen or resident undergraduates.
+- [DOE Office of Science Graduate Student Research (SCGSR)](https://science.osti.gov/wdts/scgsr) - Funds US PhD students to spend 3 to 12 months doing thesis research at a national laboratory.
+- [Amgen Scholars Program](https://amgenscholars.com/) - Summer lab research in science and biotechnology at US hosts such as Caltech, Stanford and Johns Hopkins.
+- [MIT Summer Research Program (MSRP)](https://oge.mit.edu/msrp/) - Nine-week lab research placement for undergraduates, with seminars, a research paper and a poster session.
+- [NASA Space Grant](https://www.nasa.gov/learning-resources/national-space-grant-college-and-fellowship-project/) - Network of 52 state consortia funding space-related scholarships, fellowships and student research.
 
 ## Contributing
 
