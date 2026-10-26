@@ -8,7 +8,7 @@
 
 > What engineering students in the United States need beyond the degree: free courses, FE and PE exams, internships, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 22 October 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 26 October 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -16,6 +16,7 @@
 - [Exams & Licensing](#exams--licensing)
 - [Internships & Co-ops](#internships--co-ops)
 - [Research Programs](#research-programs)
+- [Scholarships & Funding](#scholarships--funding)
 
 ## Study for Free
 
@@ -58,6 +59,21 @@
 - [Amgen Scholars Program](https://amgenscholars.com/) - Summer lab research in science and biotechnology at US hosts such as Caltech, Stanford and Johns Hopkins.
 - [MIT Summer Research Program (MSRP)](https://oge.mit.edu/msrp/) - Nine-week lab research placement for undergraduates, with seminars, a research paper and a poster session.
 - [NASA Space Grant](https://www.nasa.gov/learning-resources/national-space-grant-college-and-fellowship-project/) - Network of 52 state consortia funding space-related scholarships, fellowships and student research.
+
+## Scholarships & Funding
+
+- [FAFSA (Free Application for Federal Student Aid)](https://studentaid.gov/h/apply-for-aid/fafsa) - Federal form used to apply for grants, work-study and student loans; the 2027-28 form is available.
+- [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsf.gov/funding/initiatives/grfp) - Three funded years within five, each with a $37,000 stipend and $16,000 toward tuition and fees.
+- [SMART Scholarship-for-Service Program](https://www.smartscholarship.org/smart) - Full tuition, $30,000 to $46,000 stipends and summer internships, then a civilian job with the DoW.
+- [Barry Goldwater Scholarship](https://goldwaterscholarship.gov/) - For sophomores and juniors planning research careers in science, math or engineering; schools nominate.
+- [Tau Beta Pi Scholarships](https://www.tbp.org/scholarships.cfm) - Awards of up to $2,000 for members or candidates who will be full-time senior engineering students.
+- [SWE Scholarships](https://swe.org/scholarships/) - One application for many awards for women in engineering, engineering technology and computer science.
+- [NSBE Scholarships](https://nsbe.org/scholarships/) - Awards of $500 to $17,000 for paid members in engineering, computing and math, with GPA verification.
+- [ScholarSHPE](https://shpe.org/engage/programs/scholarshpe/) - Common scholarship application for active SHPE members pursuing STEM degrees; citizenship is not required.
+- [ASME Scholarships](https://www.asme.org/asme-programs/students-and-faculty/scholarships) - One application for mechanical engineering and MET student members, including high school seniors.
+- [DOE Computational Science Graduate Fellowship (CSGF)](https://www.krellinst.org/csgf/) - Pays a $45,000 stipend plus tuition and fees for up to four years to PhD students using HPC.
+- [Hertz Fellowship](https://www.hertzfoundation.org/) - Five years of PhD funding for up to 25 students a year in applied science, engineering and math.
+- [CyberCorps Scholarship for Service (SFS)](https://sfs.opm.gov/) - NSF-funded cybersecurity scholarships for up to 3 years, repaid with equal-length government service.
 
 ## Contributing
 
