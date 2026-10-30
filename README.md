@@ -8,7 +8,7 @@
 
 > What engineering students in the United States need beyond the degree: free courses, FE and PE exams, internships, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 26 October 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 30 October 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -17,6 +17,7 @@
 - [Internships & Co-ops](#internships--co-ops)
 - [Research Programs](#research-programs)
 - [Scholarships & Funding](#scholarships--funding)
+- [Competitions](#competitions)
 
 ## Study for Free
 
@@ -74,6 +75,21 @@
 - [DOE Computational Science Graduate Fellowship (CSGF)](https://www.krellinst.org/csgf/) - Pays a $45,000 stipend plus tuition and fees for up to four years to PhD students using HPC.
 - [Hertz Fellowship](https://www.hertzfoundation.org/) - Five years of PhD funding for up to 25 students a year in applied science, engineering and math.
 - [CyberCorps Scholarship for Service (SFS)](https://sfs.opm.gov/) - NSF-funded cybersecurity scholarships for up to 3 years, repaid with equal-length government service.
+
+## Competitions
+
+- [Formula SAE](https://www.fsaeonline.com/) - Teams design, build and race small formula-style cars, with combustion, electric and driverless entries.
+- [Baja SAE](https://www.bajasae.net/) - Teams design and build off-road vehicles for US events including Arizona, Williamsport and Michigan.
+- [American Solar Challenge and Formula Sun Grand Prix](https://www.americansolarchallenge.org/) - Collegiate solar car events: a track race set for July 2027 and a cross-country challenge in 2028.
+- [ASCE Student Symposia Competitions](https://www.asce.org/communities/student-members/conferences) - Concrete Canoe, Steel Bridge and other civil contests, with national finals at Kansas State in June 2027.
+- [AIAA Design/Build/Fly](https://aiaa.org/dbf) - Student teams design, build and fly a remote-controlled aircraft for a new mission set each year.
+- [NASA Lunabotics Challenge](https://www.nasa.gov/learning-resources/lunabotics-challenge/) - US college teams design and run a lunar construction robot, with finals at Kennedy Space Center in May 2027.
+- [NASA Human Exploration Rover Challenge](https://www.nasa.gov/learning-resources/nasa-human-exploration-rover-challenge/) - Teams from grade 6 through college build human-powered rovers for an April 2027 event in Huntsville.
+- [NASA Student Launch](https://www.nasa.gov/learning-resources/nasa-student-launch/) - Teams design, build and fly high-power rockets after a series of design reviews; launch day is in Huntsville.
+- [ICPC North America Championship](https://nac.icpc.global/) - Teams that qualify through North American regional contests compete; 2027 is hosted by BYU in March.
+- [Major League Hacking (MLH)](https://www.mlh.com/) - Runs a yearly season of student hackathons, many at US universities, and a remote stipend fellowship.
+- [RoboSub](https://robosub.org/) - Student teams build autonomous underwater vehicles for an annual RoboNation contest, next in August 2027.
+- [AIChE Chem-E-Car Competition](https://www.aiche.org/students/chem-e-car-competition) - Teams build a car powered by a chemical energy source that must travel a set distance and then stop.
 
 ## Contributing
 
