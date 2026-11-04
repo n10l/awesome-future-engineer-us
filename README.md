@@ -8,7 +8,7 @@
 
 > What engineering students in the United States need beyond the degree: free courses, FE and PE exams, internships, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 30 October 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 4 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -18,6 +18,7 @@
 - [Research Programs](#research-programs)
 - [Scholarships & Funding](#scholarships--funding)
 - [Competitions](#competitions)
+- [Professional Bodies](#professional-bodies)
 
 ## Study for Free
 
@@ -90,6 +91,21 @@
 - [Major League Hacking (MLH)](https://www.mlh.com/) - Runs a yearly season of student hackathons, many at US universities, and a remote stipend fellowship.
 - [RoboSub](https://robosub.org/) - Student teams build autonomous underwater vehicles for an annual RoboNation contest, next in August 2027.
 - [AIChE Chem-E-Car Competition](https://www.aiche.org/students/chem-e-car-competition) - Teams build a car powered by a chemical energy source that must travel a set distance and then stop.
+
+## Professional Bodies
+
+- [ASME (American Society of Mechanical Engineers)](https://www.asme.org/membership/student-membership) - Student membership costs $25 and is free in the first year; includes free courses, ebooks and career tools.
+- [IEEE Student Membership](https://students.ieee.org/) - Student branches, a global coding contest, speakers and awards for electrical and computing students.
+- [ASCE (American Society of Civil Engineers)](https://www.asce.org/communities/student-members) - Free student membership with chapters, competitions, FE exam prep and a free first professional year.
+- [AIChE (American Institute of Chemical Engineers)](https://www.aiche.org/students) - Free student membership, an annual student conference and eligibility for $50,000 in scholarships and awards.
+- [SAE International](https://www.sae.org/) - Mobility engineering society behind collegiate design series such as Formula SAE and Baja SAE.
+- [American Institute of Aeronautics and Astronautics (AIAA)](https://aiaa.org/membership/) - Aerospace engineering society; student members can enter Design/Build/Fly and other design competitions.
+- [Society of Women Engineers (SWE)](https://swe.org/) - Professional society for women in engineering, with local sections and a national scholarship program.
+- [National Society of Black Engineers (NSBE)](https://nsbe.org/) - Collegiate and professional chapters worldwide, scholarships and an annual national convention.
+- [Society of Hispanic Professional Engineers (SHPE)](https://shpe.org/) - Hispanic STEM society open to all, with InternSHPE, MentorSHPE, scholarships and a national convention.
+- [Tau Beta Pi](https://www.tbp.org/) - Engineering honor society for all disciplines, founded in 1885, with 260 collegiate chapters.
+- [National Society of Professional Engineers (NSPE)](https://www.nspe.org/membership/type-membership/student-membership) - Licensure-focused society for engineers; student membership is free and includes PE Magazine.
+- [AISES (Advancing Indigenous Science and Engineering Society)](https://aises.org/) - Supports Indigenous STEM students and professionals with chapters, scholarships and a national conference.
 
 ## Contributing
 
