@@ -8,7 +8,7 @@
 
 > What engineering students in the United States need beyond the degree: free courses, FE and PE exams, internships, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 4 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 7 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
