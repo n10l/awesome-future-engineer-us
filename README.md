@@ -8,7 +8,7 @@
 
 > What engineering students in the United States need beyond the degree: free courses, FE and PE exams, internships, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 7 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 11 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -19,6 +19,7 @@
 - [Scholarships & Funding](#scholarships--funding)
 - [Competitions](#competitions)
 - [Professional Bodies](#professional-bodies)
+- [Jobs & Careers](#jobs--careers)
 
 ## Study for Free
 
@@ -106,6 +107,15 @@
 - [Tau Beta Pi](https://www.tbp.org/) - Engineering honor society for all disciplines, founded in 1885, with 260 collegiate chapters.
 - [National Society of Professional Engineers (NSPE)](https://www.nspe.org/membership/type-membership/student-membership) - Licensure-focused society for engineers; student membership is free and includes PE Magazine.
 - [AISES (Advancing Indigenous Science and Engineering Society)](https://aises.org/) - Supports Indigenous STEM students and professionals with chapters, scholarships and a national conference.
+
+## Jobs & Careers
+
+- [Handshake](https://joinhandshake.com/) - Career network where students find internships and entry-level jobs; it also lists paid remote AI projects.
+- [USAJOBS Early Careers](https://www.usajobs.gov/EarlyCareers) - Federal hiring hub for students and recent graduates covering internships and entry-level hiring paths.
+- [BLS Occupational Outlook: Architecture and Engineering](https://www.bls.gov/ooh/architecture-and-engineering/home.htm) - Pay, outlook and education needs for engineering jobs; the group's median wage was $99,520 in May 2025.
+- [BLS Occupational Outlook: Computer and Information Technology](https://www.bls.gov/ooh/computer-and-information-technology/home.htm) - Pay and 2025-35 outlook for software and IT jobs; software developers' median pay was $134,040.
+- [O*NET OnLine](https://www.onetonline.org/) - Department of Labor database of 900+ occupations with tasks, skills, education and job outlook details.
+- [IEEE Job Site](https://jobs.ieee.org/) - Job board for electrical, electronics and computing engineers, covering industry and academic roles.
 
 ## Contributing
 
