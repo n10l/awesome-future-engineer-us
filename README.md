@@ -8,7 +8,7 @@
 
 > What engineering students in the United States need beyond the degree: free courses, FE and PE exams, internships, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 15 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 19 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -20,6 +20,7 @@
 - [Competitions](#competitions)
 - [Professional Bodies](#professional-bodies)
 - [Jobs & Careers](#jobs--careers)
+- [Communities & Channels](#communities--channels)
 
 ## Study for Free
 
@@ -116,6 +117,14 @@
 - [BLS Occupational Outlook: Computer and Information Technology](https://www.bls.gov/ooh/computer-and-information-technology/home.htm) - Pay and 2025-35 outlook for software and IT jobs; software developers' median pay was $134,040.
 - [O*NET OnLine](https://www.onetonline.org/) - Department of Labor database of 900+ occupations with tasks, skills, education and job outlook details.
 - [IEEE Job Site](https://jobs.ieee.org/) - Job board for electrical, electronics and computing engineers, covering industry and academic roles.
+
+## Communities & Channels
+
+- [Practical Engineering (YouTube)](https://www.youtube.com/@PracticalEngineeringChannel) - Civil engineer Grady Hillhouse explains infrastructure such as dams, bridges and transmission towers.
+- [ColorStack](https://www.colorstack.org/) - Nonprofit community for Black and Latinx computer science students, with 13,000+ members nationwide.
+- [Rewriting the Code](https://rewritingthecode.org/) - Free community for university and early-career women in tech, with affinity groups and career summits.
+- [Engineers Without Borders USA](https://ewb-usa.org/) - Nonprofit whose volunteer chapters run community-driven engineering projects worldwide.
+- [FIRST Alumni](https://www.firstinspires.org/community/alumni) - Network for former FIRST robotics students with scholarships, alumni groups and mentoring roles.
 
 ## Contributing
 
