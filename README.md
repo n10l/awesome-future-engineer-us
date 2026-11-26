@@ -8,7 +8,7 @@
 
 > What engineering students in the United States need beyond the degree: free courses, FE and PE exams, internships, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 23 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 26 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 <p align="center"><img src="media/roadmap.png" width="75%" alt="What to learn in the AI era for every engineering branch"></p>
 
@@ -23,6 +23,7 @@
 - [Professional Bodies](#professional-bodies)
 - [Jobs & Careers](#jobs--careers)
 - [Communities & Channels](#communities--channels)
+- [For International Students](#for-international-students)
 
 ## Study for Free
 
@@ -127,6 +128,16 @@
 - [Rewriting the Code](https://rewritingthecode.org/) - Free community for university and early-career women in tech, with affinity groups and career summits.
 - [Engineers Without Borders USA](https://ewb-usa.org/) - Nonprofit whose volunteer chapters run community-driven engineering projects worldwide.
 - [FIRST Alumni](https://www.firstinspires.org/community/alumni) - Network for former FIRST robotics students with scholarships, alumni groups and mentoring roles.
+
+## For International Students
+
+- [EducationUSA](https://educationusa.state.gov/) - State Department network of 400+ advising centers in 175+ countries that guides students on US study.
+- [Study in the States](https://studyinthestates.dhs.gov/) - DHS site explaining rules for F and M students, including the Form I-20, SEVIS fee and school search.
+- [Study in the States: Practical Training](https://studyinthestates.dhs.gov/students/training-opportunities-in-the-united-states) - DHS overview of CPT, OPT and STEM OPT work options for F-1 students and training for M-1 students.
+- [STEM OPT Hub](https://studyinthestates.dhs.gov/stem-opt-hub) - DHS guidance on the 24-month extension for STEM graduates, with Form I-983 training plan resources.
+- [USCIS: Optional Practical Training (OPT) for F-1 Students](https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students) - Eligibility, timing and Form I-765 filing for pre- and post-completion work and the 24-month STEM extension.
+- [Student and Exchange Visitor Program (SEVP)](https://www.ice.gov/sevis) - ICE program that certifies schools and runs SEVIS, the system tracking F, M and J nonimmigrants.
+- [Study and Exchange Visas (travel.state.gov)](https://travel.state.gov/content/travel/en/us-visas/study.html) - State Department pages on F, M and J visas and on applying at a US embassy or consulate.
 
 ## Contributing
 
