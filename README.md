@@ -14,6 +14,8 @@
 
 <p align="center"><img src="media/roadmap.png" width="75%" alt="What to learn in the AI era for every engineering branch"></p>
 
+<p align="center">📍 <a href="https://github.com/n10l/awesome-future-engineer/blob/main/ai-engineer-roadmap.md"><b>New: AI Engineer Roadmap</b></a> · what to learn, build and ship, stage by stage</p>
+
 ## Contents
 
 - [Study for Free](#study-for-free)
