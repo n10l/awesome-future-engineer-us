@@ -28,6 +28,7 @@
 - [Jobs & Careers](#jobs--careers)
 - [Communities & Channels](#communities--channels)
 - [For International Students](#for-international-students)
+- [Related](#related)
 
 ## Study for Free
 
@@ -142,6 +143,13 @@
 - [USCIS: Optional Practical Training (OPT) for F-1 Students](https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students) - Eligibility, timing and Form I-765 filing for pre- and post-completion work and the 24-month STEM extension.
 - [Student and Exchange Visitor Program (SEVP)](https://www.ice.gov/sevis) - ICE program that certifies schools and runs SEVIS, the system tracking F, M and J nonimmigrants.
 - [Study and Exchange Visas (travel.state.gov)](https://travel.state.gov/content/travel/en/us-visas/study.html) - State Department pages on F, M and J visas and on applying at a US embassy or consulate.
+
+## Related
+
+- [Awesome Latest](https://github.com/n10l/awesome-latest#readme) - What's trending in tech right now.
+- [Awesome Investing Careers](https://github.com/n10l/awesome-investing-careers#readme) - How to break into VC, private equity, hedge funds and public markets.
+- [Awesome Venture Capital](https://github.com/n10l/awesome-venture-capital#readme) - VC firms, accelerators and their application deadlines.
+- [Awesome Startup Credits](https://github.com/n10l/awesome-startup-credits#readme) - Free credits and perks for startups.
 
 ## Contributing
 
