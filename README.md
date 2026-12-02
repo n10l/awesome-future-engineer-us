@@ -6,7 +6,7 @@
 	<a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
 </p>
 
-<p align="center">Editions: <a href="https://github.com/n10l/awesome-future-engineer#readme">🌍 Global</a> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-india#readme">🇮🇳 India</a> &nbsp;·&nbsp; <b>🇺🇸 US</b></p>
+<p align="center">Editions: <a href="https://github.com/n10l/awesome-future-engineer#readme">🌍 Global</a> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-india#readme">🇮🇳 India</a> &nbsp;·&nbsp; <b>🇺🇸 US</b> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-uk#readme">🇬🇧 UK</a> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-canada#readme">🇨🇦 Canada</a> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-australia#readme">🇦🇺 Australia</a> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-europe#readme">🇪🇺 Europe</a> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-asia#readme">🌏 Asia</a></p>
 
 > What engineering students in the United States need beyond the degree: free courses, FE and PE exams, internships, research programs, scholarships and competitions.
 
