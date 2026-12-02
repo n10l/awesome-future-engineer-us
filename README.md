@@ -6,9 +6,11 @@
 	<a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
 </p>
 
+<p align="center">Editions: <a href="https://github.com/n10l/awesome-future-engineer#readme">🌍 Global</a> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-india#readme">🇮🇳 India</a> &nbsp;·&nbsp; <b>🇺🇸 US</b></p>
+
 > What engineering students in the United States need beyond the degree: free courses, FE and PE exams, internships, research programs, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 26 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 2 December 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 <p align="center"><img src="media/roadmap.png" width="75%" alt="What to learn in the AI era for every engineering branch"></p>
 
